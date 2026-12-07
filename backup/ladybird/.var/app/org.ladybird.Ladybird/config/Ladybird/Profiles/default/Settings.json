@@ -4,7 +4,10 @@
   "restorePreviousSession": false,
   "translationPrefersHigherQuality": false,
   "appearance": {
+    "showAllTabsButton": true,
+    "showSidebarButton": true,
     "showMenuBar": false,
+    "alwaysShowScrollbars": true,
     "showBookmarksBar": "never",
     "interfaceTheme": "system",
     "websiteColorScheme": "system",
@@ -21,7 +24,9 @@
     "verticalTabsExpanded": false,
     "verticalTabsExpandOnHover": false,
     "verticalTabsPosition": "left",
-    "everythingInSidebar": false
+    "everythingInSidebar": false,
+    "discardHiddenTabsAfterMinutes": 120,
+    "tabProcesses": "perOrigin"
   },
   "browsingBehavior": {
     "enableAutoscroll": true,
@@ -32,8 +37,11 @@
     "suggestions": true
   },
   "autoplay": {
-    "policy": "block-audio",
+    "policy": "block-audio-and-video",
     "siteFilters": []
+  },
+  "camera": {
+    "policy": "block"
   },
   "geolocation": {
     "policy": "block"
@@ -45,7 +53,7 @@
     "policy": "block"
   },
   "globalPrivacyControl": false,
-  "crashReportSending": "ask",
+  "crashReportSending": "never",
   "backgroundNetworking": {
     "enabled": true,
     "features": {
@@ -105,6 +113,8 @@
     "downloads.split_without_validators": false,
     "downloads.restart_stalled_connections": true,
     "debug.compositor.disable_high_dynamic_range_surfaces": false,
+    "security.certificates.offer_to_trust_self_signed": false,
+    "security.certificates.offer_to_trust_invalid": false,
     "updates.check_interval_minutes": 240
   }
 }
