@@ -26,6 +26,7 @@ function vim.lsp.util.open_floating_preview(contents, syntax, opts, ...)
     opts.max_width = opts.max_width or 100
     opts.max_height = opts.max_height or 15
     return orig_util_open_floating_preview(contents, syntax, opts, ...)
+end
 
 -- keymap to format current file
 vim.keymap.set({ "n", "i" }, "<A-t>", vim.lsp.buf.format)
@@ -44,4 +45,3 @@ vim.api.nvim_create_autocmd('TextYankPost', {
     group = vim.api.nvim_create_augroup('kickstart-highlight-yank', { clear = true }),
     callback = function() vim.hl.on_yank() end,
 })
-end
