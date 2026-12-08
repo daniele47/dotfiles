@@ -29,7 +29,7 @@ function root_init() {
     dnf -y install gpxsee keepassxc haruna
 
     # cli utilities
-    dnf -y install git bat neovim lsd rclone
+    dnf -y install git bat neovim lsd rclone podman
 
     # update
     dnf -y update
