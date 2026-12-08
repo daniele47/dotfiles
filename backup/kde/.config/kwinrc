@@ -20,6 +20,9 @@ shakecursorEnabled=false
 [TabBox]
 LayoutName=big_icons
 
+[Wayland]
+InputMethod[$e]=
+
 [Xwayland]
 XwaylandEavesdrops=None
 
