@@ -3,11 +3,7 @@
 set -euo pipefail
 
 function root_init() {
-    # wipe flatpaks
-    if command -v flatpak &>/dev/null; then
-        flatpak uninstall --all --delete-data -y
-    fi
-
+  
     # dnf packages cleanup
     dnf -y remove akregator dragon kontact khelpcenter gwenview
     dnf -y remove kde-connect kmail korganizer elisa-player akonadi*
