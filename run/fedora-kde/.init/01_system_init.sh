@@ -16,11 +16,14 @@ function root_init() {
     dnf -y remove kmines skanpage kpat kcharselect plasma-drkonqi
     dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
     dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration flatpak
-    dnf -y remove filelight
+    dnf -y remove filelight dnf-plugins-core
     dnf -y autoremove
 
+    # gui apps
+    dnf -y install gpxsee keepassxc haruna
+
     # cli utilities
-    dnf -y install git bat neovim lsd
+    dnf -y install git bat neovim lsd rclone
 
     # update
     dnf -y update
