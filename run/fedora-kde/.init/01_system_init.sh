@@ -17,6 +17,7 @@ function root_init() {
     dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
     dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration flatpak
     dnf -y remove filelight dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
+    dnf -y remove kwalletmanager5
     dnf -y autoremove
 
     # install codecs
@@ -26,7 +27,7 @@ function root_init() {
     dnf -y swap ffmpeg-free ffmpeg --allowerasing
 
     # gui apps
-    dnf -y install gpxsee keepassxc haruna
+    dnf -y install gpxsee keepassxc haruna keepsecret
 
     # cli utilities
     dnf -y install git bat neovim lsd rclone podman
