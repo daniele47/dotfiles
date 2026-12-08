@@ -28,7 +28,7 @@ vim.api.nvim_create_autocmd('PackChanged', {
 })
 
 -- configure plugins
--- require('plugins.gitsigns')
+require('plugins.gitsigns')
 require('plugins.telescope')
--- require('plugins.treesitter')
+require('plugins.treesitter')
 require('plugins.oil')
