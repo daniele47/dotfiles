@@ -19,6 +19,12 @@ function root_init() {
     dnf -y remove filelight dnf-plugins-core
     dnf -y autoremove
 
+    # install codecs
+    dnf -y install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm" \
+                "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm"
+    dnf config-manager setopt fedora-cisco-openh264.enabled=1
+    dnf -y swap ffmpeg-free ffmpeg --allowerasing
+
     # gui apps
     dnf -y install gpxsee keepassxc haruna
 
