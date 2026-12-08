@@ -6,19 +6,10 @@ vim.diagnostic.config({
     update_in_insert = false,
     severity_sort = true,
     float = { border = 'single', source = 'if_many' },
-    signs = true,
+    signs = false,
     underline = { severity = { min = vim.diagnostic.severity.WARN } },
-    virtual_text = true, 
+    virtual_text = true,
     virtual_lines = false,
-    jump = {
-        on_jump = function(_, bufnr)
-            vim.diagnostic.open_float {
-                bufnr = bufnr,
-                scope = 'cursor',
-                focus = false,
-            }
-        end,
-    },
 })
 
 -- configure lsp floating windows
