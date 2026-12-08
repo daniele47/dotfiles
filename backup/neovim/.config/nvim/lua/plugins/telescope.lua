@@ -4,7 +4,6 @@ if not ok then return end
 local actions = require("telescope.actions")
 local builtin = require("telescope.builtin")
 local themes = require("telescope.themes")
-local file_ignore_patterns = { "%.git/", "node_modules/", "__pycache__/", "%.venv/", "target/", "dist/", "build/" }
 local dropdown_opts = { layout_config = { width = 0.5, height = 0.5 }, preview = false }
 
 -- setup telescope
@@ -31,7 +30,7 @@ telescope.setup({
 vim.keymap.set({ 'n', 'i' }, '<A-a>', function() builtin.builtin() end)
 vim.keymap.set({ 'n', 'i' }, '<A-h>', function() builtin.help_tags() end)
 vim.keymap.set({ 'n', 'i' }, '<A-f>', function() builtin.find_files() end)
-vim.keymap.set({ 'n', 'i' }, '<A-s-f>', function() builtin.find_files({ file_ignore_patterns, hidden = true }) end)
+vim.keymap.set({ 'n', 'i' }, '<A-s-f>', function() builtin.find_files({ hidden = true }) end)
 vim.keymap.set({ 'n', 'i' }, '<A-b>', function() builtin.buffers() end)
 vim.keymap.set({ 'n', 'i' }, '<A-s-b>', function() builtin.buffers({ only_cwd = true, }) end)
 vim.keymap.set({ 'n', 'i' }, '<A-s-g>', function() builtin.grep_string() end)
