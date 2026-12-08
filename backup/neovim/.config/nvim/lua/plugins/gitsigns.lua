@@ -2,6 +2,7 @@
 local ok, gitsigns = pcall(require, 'gitsigns')
 if not ok then return end
 
+-- setup plugin
 gitsigns.setup {
     signs = {
         add = { text = '+' },

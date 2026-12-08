@@ -15,6 +15,11 @@ vim.pack.add {
     gh 'neovim/nvim-lspconfig',
     gh 'mason-org/mason.nvim',
     gh 'mason-org/mason-lspconfig.nvim',
+    -- blink
+    gh 'saghen/blink.cmp',
+    gh "saghen/blink.lib",
+    gh "L3MON4D3/LuaSnip",
+    gh "rafamadriz/friendly-snippets",
 }
 
 -- run on plugin install/update
@@ -37,3 +42,4 @@ require('plugins.telescope')
 require('plugins.treesitter')
 require('plugins.oil')
 require('plugins.lsp')
+require('plugins.blink')
