@@ -26,8 +26,8 @@ vim.opt.ignorecase = true     -- case insensitive searches
 vim.opt.pumheight = 15        -- max height of popups
 vim.opt.signcolumn = "yes"    -- always have signcolumn
 vim.o.breakindent = true      -- enable breaking long lines
--- vim.g.loaded_netrw = 1        -- do not load netwr
--- vim.g.loaded_netrwPlugin = 1
+vim.g.loaded_netrw = 1        -- do not load netwr
+vim.g.loaded_netrwPlugin = 1
 
 -- set colorscheme
 vim.cmd.colorscheme("ultimate")
