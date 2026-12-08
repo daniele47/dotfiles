@@ -3,7 +3,7 @@ local ok, oil = pcall(require, "oil")
 if not ok then return end
 
 -- setup oil
-require("oil").setup({
+oil.setup({
     default_file_explorer = true,
     view_options = {
         show_hidden = true,
@@ -29,8 +29,7 @@ require("oil").setup({
 
 -- keymaps
 vim.keymap.set("n", "-", function()
-	if vim.api.nvim_win_get_config(0).relative == "" then
-		require("oil").open()
-	end
+    if vim.api.nvim_win_get_config(0).relative == "" then
+        oil.open()
+    end
 end)
-

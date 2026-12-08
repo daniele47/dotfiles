@@ -1,53 +1,53 @@
 -- clear highlighting
 vim.cmd("highlight clear")
 if vim.fn.exists("syntax_on") then
-	vim.cmd("syntax reset")
+    vim.cmd("syntax reset")
 end
 
 -- color palette
 local col = {
-	fg = {
-		white = { gui = "#dadada", tui = 253 },
-		red = { gui = "#d75f5f", tui = 167 },
-		gold = { gui = "#d7af5f", tui = 179 },
-		green = { gui = "#87d75f", tui = 113 },
-		lblue = { gui = "#5fd7d7", tui = 80 },
-		blue = { gui = "#5f87d7", tui = 68 },
-		pink = { gui = "#d75fd7", tui = 170 },
-		lgrey = { gui = "#a0a0a0", tui = 247 },
-		grey = { gui = "#5f5f87", tui = 60 },
-		black = { gui = "#1c1c1c", tui = 234 },
-		error = { gui = "#ff3333", tui = 196 },
-		warning = { gui = "#ffcc00", tui = 220 },
-	},
-	bg = {
-		white = { gui = "#dadada", tui = 253 },
-		yellow = { gui = "#d7af5f", tui = 179 },
-		pink = { gui = "#ff87ff", tui = 213 },
-		red = { gui = "#ff5f5f", tui = 203 },
-		green = { gui = "#00af5f", tui = 35 },
-		lblue = { gui = "#87afff", tui = 111 },
-		diff_grey = { gui = "#4c4f69", tui = 239 },
-		diff_lblue = { gui = "#252842", tui = 235 },
-		diff_blue = { gui = "#161821", tui = 233 },
-	},
+    fg = {
+        white = { gui = "#dadada", tui = 253 },
+        red = { gui = "#d75f5f", tui = 167 },
+        gold = { gui = "#d7af5f", tui = 179 },
+        green = { gui = "#87d75f", tui = 113 },
+        lblue = { gui = "#5fd7d7", tui = 80 },
+        blue = { gui = "#5f87d7", tui = 68 },
+        pink = { gui = "#d75fd7", tui = 170 },
+        lgrey = { gui = "#a0a0a0", tui = 247 },
+        grey = { gui = "#5f5f87", tui = 60 },
+        black = { gui = "#1c1c1c", tui = 234 },
+        error = { gui = "#ff3333", tui = 196 },
+        warning = { gui = "#ffcc00", tui = 220 },
+    },
+    bg = {
+        white = { gui = "#dadada", tui = 253 },
+        yellow = { gui = "#d7af5f", tui = 179 },
+        pink = { gui = "#ff87ff", tui = 213 },
+        red = { gui = "#ff5f5f", tui = 203 },
+        green = { gui = "#00af5f", tui = 35 },
+        lblue = { gui = "#87afff", tui = 111 },
+        diff_grey = { gui = "#4c4f69", tui = 239 },
+        diff_lblue = { gui = "#252842", tui = 235 },
+        diff_blue = { gui = "#161821", tui = 233 },
+    },
 }
 
 -- util function to assign colors
 local function hi(hl, fg, bg, other)
-	local values = other or {}
-	if fg ~= nil then
-		values.fg = fg.gui
-		values.ctermfg = fg.tui
-	end
-	if bg ~= nil then
-		values.bg = bg.gui
-		values.ctermbg = bg.tui
-	end
-	if type(fg) == "string" then
-		values.link = fg
-	end
-	vim.api.nvim_set_hl(0, hl, values)
+    local values = other or {}
+    if fg ~= nil then
+        values.fg = fg.gui
+        values.ctermfg = fg.tui
+    end
+    if bg ~= nil then
+        values.bg = bg.gui
+        values.ctermbg = bg.tui
+    end
+    if type(fg) == "string" then
+        values.link = fg
+    end
+    vim.api.nvim_set_hl(0, hl, values)
 end
 
 -- :h group-name

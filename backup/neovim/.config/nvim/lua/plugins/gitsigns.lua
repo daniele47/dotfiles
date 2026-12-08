@@ -4,13 +4,13 @@ if not ok then return end
 
 gitsigns.setup {
     signs = {
-        add = { text = '+' }, 
-        change = { text = '~' }, 
-        delete = { text = '_' }, 
-        topdelete = { text = '‾' }, 
-        changedelete = { text = '~' }, 
+        add = { text = '+' },
+        change = { text = '~' },
+        delete = { text = '_' },
+        topdelete = { text = '‾' },
+        changedelete = { text = '~' },
     },
-    on_attach = function(bufnr)
+    on_attach = function()
         vim.keymap.set('n', ']c', function()
             if vim.wo.diff then
                 vim.cmd.normal { ']c', bang = true }

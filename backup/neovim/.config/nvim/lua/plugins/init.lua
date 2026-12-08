@@ -1,6 +1,6 @@
 -- declare plugins
 local function gh(repo) return 'https://github.com/' .. repo end
-vim.pack.add { 
+vim.pack.add {
     -- gitsigns
     gh 'lewis6991/gitsigns.nvim',
     -- telescope
@@ -11,6 +11,10 @@ vim.pack.add {
     gh 'nvim-treesitter/nvim-treesitter',
     -- oil
     gh 'stevearc/oil.nvim',
+    -- lsp
+    gh 'neovim/nvim-lspconfig',
+    gh 'mason-org/mason.nvim',
+    gh 'mason-org/mason-lspconfig.nvim',
 }
 
 -- run on plugin install/update
@@ -32,3 +36,4 @@ require('plugins.gitsigns')
 require('plugins.telescope')
 require('plugins.treesitter')
 require('plugins.oil')
+require('plugins.lsp')

@@ -16,7 +16,7 @@ vim.api.nvim_create_autocmd('FileType', {
         local buf, filetype = args.buf, args.match
         local language = vim.treesitter.language.get_lang(filetype)
         if not language then return end
-        local installed_parsers = require('nvim-treesitter').get_installed 'parsers'
+        local installed_parsers = treesitter.get_installed 'parsers'
         if vim.tbl_contains(installed_parsers, language) then
             treesitter_try_attach(buf, language)
         elseif vim.tbl_contains(available_parsers, language) then
