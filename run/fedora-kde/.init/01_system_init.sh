@@ -31,6 +31,7 @@ function root_init() {
 
     # cli utilities
     dnf -y install git bat neovim lsd rclone podman
+    dnf -y zsh zsh-autosuggestions zsh-syntax-highlighting
 
     # update
     dnf -y update
