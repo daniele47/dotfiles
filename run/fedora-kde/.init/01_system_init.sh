@@ -15,9 +15,9 @@ function root_init() {
     dnf -y remove kamoso plasma-welcome kdebugsettings kfind kmahjongg
     dnf -y remove kmines skanpage kpat kcharselect plasma-drkonqi
     dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
-    dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration flatpak
+    dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration kwalletmanager5
     dnf -y remove filelight dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
-    dnf -y remove kwalletmanager5 plasma-browser-integration
+    dnf -y remove plasma-browser-integration
     dnf -y autoremove
 
     # install codecs
@@ -30,8 +30,7 @@ function root_init() {
     dnf -y install gpxsee keepassxc haruna keepsecret
 
     # cli utilities
-    dnf -y install git bat neovim lsd rclone podman htop
-    dnf -y zsh zsh-autosuggestions zsh-syntax-highlighting
+    dnf -y install git bat neovim lsd rclone podman distrobox htop
 
     # update
     dnf -y update
