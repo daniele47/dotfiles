@@ -38,3 +38,6 @@ local path_segment='[%f%F{yellow}%n@%m%f:%F{cyan}%(4~|.../%3~|%~)%f]%f'
 local git_segment='$(parse_git_info)'
 local prompt_symbol='%(?. . %F{red}[%?]%f )%(#.#.%%) '
 PROMPT="${container_segment}${path_segment}${git_segment}${prompt_symbol}"
+
+# disable handling not found commands
+unfunction command_not_found_handler 
