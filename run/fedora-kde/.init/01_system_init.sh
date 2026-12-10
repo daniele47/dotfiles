@@ -17,7 +17,7 @@ function root_init() {
     dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
     dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration flatpak
     dnf -y remove filelight dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
-    dnf -y remove kwalletmanager5
+    dnf -y remove kwalletmanager5 plasma-browser-integration
     dnf -y autoremove
 
     # install codecs
