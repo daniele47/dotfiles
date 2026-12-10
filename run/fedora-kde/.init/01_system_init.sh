@@ -30,7 +30,7 @@ function root_init() {
     dnf -y install gpxsee keepassxc haruna keepsecret
 
     # cli utilities
-    dnf -y install git bat neovim lsd rclone podman
+    dnf -y install git bat neovim lsd rclone podman htop
     dnf -y zsh zsh-autosuggestions zsh-syntax-highlighting
 
     # update
