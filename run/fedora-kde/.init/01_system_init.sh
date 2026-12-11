@@ -27,7 +27,7 @@ function root_init() {
     dnf -y swap ffmpeg-free ffmpeg --allowerasing
 
     # gui apps
-    dnf -y install gpxsee keepassxc haruna keepsecret
+    dnf -y install gpxsee haruna koko keepassxc keepsecret
 
     # cli utilities
     dnf -y install git bat neovim lsd rclone podman
