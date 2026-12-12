@@ -5,6 +5,9 @@ ShowMoveToOtherSplitView=false
 ShowOpenInSplitView=false
 ShowViewMode=false
 
+[DetailsMode]
+PreviewSize=32
+
 [General]
 ShowStatusBar=FullWidth
 Version=202
