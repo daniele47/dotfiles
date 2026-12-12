@@ -241,6 +241,7 @@ user_pref("sidebar.verticalTabs", true);
 user_pref("sidebar.verticalTabs.dragToPinPromo.dismissed", true);
 user_pref("signon.rememberSignons", false);
 user_pref("signon.rustMirror.migrationNeeded", true);
+user_pref("browser.startup.homepage", "about:home");
 user_pref("startup.homepage_welcome_url", "");
 user_pref("storage.vacuum.last.index", 0);
 user_pref("storage.vacuum.last.places.sqlite", 1768008827);
