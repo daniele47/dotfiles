@@ -11,12 +11,12 @@ function root_init() {
     # dnf packages cleanup
     dnf -y remove akregator dragon kontact khelpcenter gwenview
     dnf -y remove kde-connect kmail korganizer elisa-player akonadi*
-    dnf -y remove neochat krfb mediawriter krdc kleopatra
+    dnf -y remove neochat krfb mediawriter krdc kleopatra filelight
     dnf -y remove kamoso plasma-welcome kdebugsettings kfind kmahjongg
     dnf -y remove kmines skanpage kpat kcharselect plasma-drkonqi
     dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
-    dnf -y remove gnome-abrt firewall-config toolbox plasma-browser-integration kwalletmanager5
-    dnf -y remove filelight dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
+    dnf -y remove gnome-abrt firewall-config plasma-browser-integration kwalletmanager5
+    dnf -y remove dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
     dnf -y remove plasma-browser-integration flatpak PackageKit-command-not-found
     dnf -y autoremove
 
@@ -30,7 +30,7 @@ function root_init() {
     dnf -y install gpxsee haruna koko keepassxc keepsecret
 
     # cli utilities
-    dnf -y install git bat neovim lsd rclone podman
+    dnf -y install git bat neovim lsd rclone podman encapsule
 
     # update
     dnf -y update
