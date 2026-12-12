@@ -6,19 +6,18 @@ if command -v xdg-open &>/dev/null; then
 fi
 
 # set editor
-if command -v /bin/vim &>/dev/null; then
-    export EDITOR=vim
-elif command -v /bin/nvim &>/dev/null; then
-    export EDITOR=nvim
-    alias vim='nvim'
-elif command -v /bin/vi &>/dev/null; then
-    export EDITOR=vi
-    alias vim='vi'
-fi
+for editor in nvim vim vi; do
+    if command -v "/bin/$editor" &>/dev/null; then
+        export EDITOR="$editor"
+        break
+    fi
+done
+function vim() {
+    "$EDITOR" "$@"
+}
 
 # User specific environment
 if ! [[ "$PATH" =~ "$HOME/.local/bin" ]]; then
     PATH="$HOME/.local/bin:$PATH"
 fi
 export PATH
-
