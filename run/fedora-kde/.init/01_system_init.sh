@@ -20,6 +20,12 @@ function root_init() {
     dnf -y remove plasma-browser-integration flatpak PackageKit-command-not-found
     dnf -y autoremove
 
+    # avoid pkgs from being reinstalled as weak deps
+    printf '%s\n' \
+        '[main]' \
+        'exclude_from_weak=plasma-browser-integration,kwalletmanager5,PackageKit-command-not-found,flatpak' \
+        >/etc/dnf/libdnf5.conf.d/10-init-script.conf
+
     # install codecs
     dnf -y install "https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm" \
         "https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm"
