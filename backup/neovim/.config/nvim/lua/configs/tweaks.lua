@@ -28,14 +28,11 @@ vim.keymap.set({ "n", "i" }, "<A-t>", vim.lsp.buf.format)
 -- additional keymaps for buffers with lsp attached
 vim.api.nvim_create_autocmd("LspAttach", {
     desc = "Create keymaps for buffers with lsp attached",
-    callback = function(event)
-        vim.keymap.set("n", "gd", vim.lsp.buf.definition, { buffer = event.buf })
-    end,
+    callback = function(event) vim.keymap.set("n", "gd", vim.lsp.buf.definition, { buffer = event.buf }) end,
 })
 
--- highlight when yanking text
-vim.api.nvim_create_autocmd('TextYankPost', {
-    desc = 'Highlight when yanking (copying) text',
-    group = vim.api.nvim_create_augroup('kickstart-highlight-yank', { clear = true }),
-    callback = function() vim.hl.on_yank() end,
+-- Highlight when yanking text
+vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
+    desc = 'Highlight when yanking/putting text',
+    callback = function() vim.hl.hl_op() end,
 })
