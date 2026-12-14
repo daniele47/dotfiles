@@ -286,7 +286,7 @@ activate widget 42=none,none,Activate Activity Pager Widget
 activate widget 65=none,none,Activate Digital Clock Widget
 clear history=none,none,Clear Notification History
 clear-history=Meta+Shift+V,none,Clear Clipboard History
-clipboard_action=none,Meta+Ctrl+X,Automatic Action Popup Menu
+clipboard_action=none,none,Toggle Automatic Popping Up of Action Menu
 cycle-panels=none,Meta+Alt+P,Move keyboard focus between panels
 cycleNextAction=none,none,Next History Item
 cyclePrevAction=none,none,Previous History Item
@@ -320,3 +320,13 @@ _launch=none
 
 [services][org.kde.screenreader.desktop]
 toggleScreenReader=none
+
+[services][org.kde.spectacle.desktop]
+ActiveWindowScreenShot=none
+FullScreenScreenShot=none
+RecordRegion=none
+RecordScreen=none
+RecordWindow=none
+RectangularRegionScreenShot=none
+WindowUnderCursorScreenShot=none
+_launch=Print
