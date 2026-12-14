@@ -36,7 +36,7 @@ function root_init() {
     dnf -y install gpxsee haruna koko keepassxc keepsecret
 
     # cli utilities
-    dnf -y install git bat neovim lsd rclone podman
+    dnf -y install git bat neovim lsd rclone podman trash
 
     # update
     dnf -y update
