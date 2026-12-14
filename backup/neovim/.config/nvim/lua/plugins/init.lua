@@ -1,3 +1,6 @@
+-- pack lock file is state, NOT config!
+vim.o.packlockfile = vim.fs.joinpath(vim.fn.stdpath("state"), "nvim-pack-lock.json")
+
 -- declare plugins
 local function gh(repo) return 'https://github.com/' .. repo end
 vim.pack.add {
