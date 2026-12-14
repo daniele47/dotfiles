@@ -4,8 +4,6 @@ vim.o.packlockfile = vim.fs.joinpath(vim.fn.stdpath("state"), "nvim-pack-lock.js
 -- declare plugins
 local function gh(repo) return 'https://github.com/' .. repo end
 vim.pack.add {
-    -- gitsigns
-    gh 'lewis6991/gitsigns.nvim',
     -- telescope
     gh 'nvim-lua/plenary.nvim',
     gh 'nvim-telescope/telescope.nvim',
@@ -40,7 +38,6 @@ vim.api.nvim_create_autocmd('PackChanged', {
 })
 
 -- configure plugins
-require('plugins.gitsigns')
 require('plugins.telescope')
 require('plugins.treesitter')
 require('plugins.oil')

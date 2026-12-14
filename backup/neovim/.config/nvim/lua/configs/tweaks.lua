@@ -1,9 +1,12 @@
+-- faster load times
+vim.loader.enable()
+
 -- configure diagnostics
 vim.diagnostic.config({
     update_in_insert = false,
     severity_sort = true,
     float = { border = 'single', source = 'if_many' },
-    signs = false,
+    signs = true,
     underline = { severity = { min = vim.diagnostic.severity.WARN } },
     virtual_text = true,
     virtual_lines = false,
