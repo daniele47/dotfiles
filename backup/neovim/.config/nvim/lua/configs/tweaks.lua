@@ -1,6 +1,3 @@
--- faster load times
-vim.loader.enable()
-
 -- setup dir.lua global keymap
 vim.keymap.set('n', '-', '<Plug>(nvim-dir-up)')
 
@@ -35,7 +32,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 })
 
 -- Highlight when yanking text
-vim.api.nvim_create_autocmd({ 'TextYankPost', 'TextPutPost' }, {
+vim.api.nvim_create_autocmd('TextYankPost', {
     desc = 'Highlight when yanking/putting text',
     callback = function() vim.hl.hl_op() end,
 })
