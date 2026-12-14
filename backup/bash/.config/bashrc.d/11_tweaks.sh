@@ -1,6 +1,9 @@
 # history expand before running
 shopt -s histverify
 
+# allow ** powerful expansions
+shopt -s globstar
+
 # cd can be skipped to change directory
 shopt -s autocd
 
