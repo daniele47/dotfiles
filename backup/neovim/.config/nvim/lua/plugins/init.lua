@@ -7,7 +7,6 @@ vim.pack.add {
     -- telescope
     gh 'nvim-lua/plenary.nvim',
     gh 'nvim-telescope/telescope.nvim',
-    gh 'nvim-telescope/telescope-ui-select.nvim',
     -- treesitter
     gh 'nvim-treesitter/nvim-treesitter',
     -- lsp

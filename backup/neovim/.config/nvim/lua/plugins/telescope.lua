@@ -21,9 +21,6 @@ telescope.setup({
             },
         },
     },
-    extensions = {
-        ['ui-select'] = { themes.get_dropdown(dropdown_opts) },
-    },
 })
 
 -- keymaps
