@@ -31,4 +31,3 @@ vim.g.loaded_netrwPlugin = 1
 
 -- set colorscheme
 vim.cmd.colorscheme("ultimate")
-

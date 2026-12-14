@@ -1,6 +1,9 @@
 -- faster load times
 vim.loader.enable()
 
+-- setup dir.lua global keymap
+vim.keymap.set('n', '-', '<Plug>(nvim-dir-up)')
+
 -- configure diagnostics
 vim.diagnostic.config({
     update_in_insert = false,
