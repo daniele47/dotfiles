@@ -14,10 +14,10 @@ function root_init() {
     dnf -y remove neochat krfb mediawriter krdc kleopatra filelight
     dnf -y remove kamoso plasma-welcome kdebugsettings kfind kmahjongg
     dnf -y remove kmines skanpage kpat kcharselect plasma-drkonqi
-    dnf -y remove im-chooser kjournald kmouth kolourpaint setroubleshoot
-    dnf -y remove gnome-abrt firewall-config plasma-browser-integration kwalletmanager5
-    dnf -y remove dnf-plugins-core libreoffice-draw libreoffice-impress libreoffice-math
-    dnf -y remove plasma-browser-integration flatpak PackageKit-command-not-found
+    dnf -y remove im-chooser kjournald kmouth kolourpaint flatpak
+    dnf -y remove gnome-abrt firewall-config plasma-browser-integration
+    dnf -y remove dnf-plugins-core kwalletmanager5 setroubleshoot
+    dnf -y remove plasma-browser-integration PackageKit-command-not-found
     dnf -y autoremove
 
     # avoid pkgs from being reinstalled as weak deps
