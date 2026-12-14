@@ -1,6 +1,3 @@
--- faster startup
-vim.loader.enable()
-
 -- configure diagnostics
 vim.diagnostic.config({
     update_in_insert = false,
