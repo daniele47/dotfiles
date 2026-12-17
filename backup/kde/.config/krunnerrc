@@ -3,7 +3,6 @@ baloosearchEnabled=false
 krunner_appstreamEnabled=false
 krunner_bookmarksrunnerEnabled=false
 krunner_keysEnabled=false
-krunner_killEnabled=false
 krunner_konsoleprofilesEnabled=false
 krunner_kwinEnabled=false
 krunner_placesrunnerEnabled=false
@@ -15,7 +14,6 @@ krunner_shellEnabled=false
 krunner_webshortcutsEnabled=false
 locationsEnabled=false
 org.kde.activities2Enabled=false
-windowsEnabled=false
 
 [Plugins][Favorites]
-plugins=krunner_services,krunner_systemsettings
+plugins=windows,krunner_services

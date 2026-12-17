@@ -4,5 +4,8 @@ ShowDesktopPreviewBanner=false
 [KDE]
 LookAndFeelPackage=org.kde.breezedark.desktop
 
+[KFileDialog Settings]
+Show hidden files=true
+
 [Sounds]
 Enable=false
