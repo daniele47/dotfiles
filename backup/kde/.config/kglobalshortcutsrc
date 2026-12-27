@@ -318,6 +318,3 @@ _launch=none
 
 [services][org.kde.screenreader.desktop]
 toggleScreenReader=none
-
-[services][org.kde.spectacle.desktop]
-_launch=Print
