@@ -320,11 +320,8 @@ _launch=none
 toggleScreenReader=none
 
 [services][org.kde.spectacle.desktop]
-ActiveWindowScreenShot=none
-FullScreenScreenShot=none
 RecordRegion=none
 RecordScreen=none
 RecordWindow=none
 RectangularRegionScreenShot=none
-WindowUnderCursorScreenShot=none
 _launch=Print
