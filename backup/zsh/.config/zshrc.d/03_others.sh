@@ -1,1 +1,0 @@
-../../../bash/.config/bashrc.d/03_others.sh

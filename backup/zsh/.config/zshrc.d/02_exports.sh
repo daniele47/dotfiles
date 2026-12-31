@@ -1,1 +1,0 @@
-../../../bash/.config/bashrc.d/02_exports.sh
